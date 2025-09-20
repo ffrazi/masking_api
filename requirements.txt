@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart        # handle file uploads
+pdfplumber             # text extraction from PDF
+PyMuPDF                # optional alternative PDF parsing
+pytesseract            # OCR for images
+Pillow                 # for image handling
+pandas                 # for Excel/CSV
+openpyxl               # for Excel I/O
