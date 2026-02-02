@@ -1,4 +1,4 @@
-# 🔒 Masking API – PII / PHI Data Sanitizer
+# Masking API – PII / PHI Data Sanitizer
 
 This repository contains the source code for **Masking API**, a FastAPI-based microservice that detects and masks PII (Personally Identifiable Information) and PHI (Protected Health Information) in uploaded files.  
 
@@ -8,7 +8,7 @@ Live Demo on Render: **[https://masking-api.onrender.com/docs](https://masking-a
 
 ---
 
-## 📚 How This Project Was Built
+## How This Project Was Built
 
 1. **FastAPI App**  
    * Created a Python package `app/` with:
@@ -98,7 +98,7 @@ Swagger UI at: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
-## 🐳 Running in Docker
+## Running in Docker
 
 ```bash
 docker build -t masking-api .
@@ -109,7 +109,7 @@ Swagger UI at: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
 ---
 
-## ☁️ Live API on Render
+## Live API on Render
 
 Swagger UI:
 [https://masking-api.onrender.com/docs](https://masking-api.onrender.com/docs)
@@ -126,7 +126,7 @@ This returns a ZIP file of masked files.
 
 ---
 
-## 🔗 Using This Service in Other Projects (Pipeline Integration)
+## Using This Service in Other Projects (Pipeline Integration)
 
 You can call the endpoints from Python, JS or any HTTP client. Example in Python:
 
@@ -154,10 +154,11 @@ Integrate this directly into your main project’s workflow — it behaves as a 
 
 ---
 
-## 📝 Notes
+## Notes
 
 * All processing is done in-memory; nothing is written to server disk.
 * OCR requires `tesseract-ocr` which is installed in the Dockerfile.
 * To adjust or add new masking rules, edit `app/masking.py`.
 
 ---
+
